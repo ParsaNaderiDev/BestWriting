@@ -1,0 +1,5 @@
+<svg width="320" height="96" viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="96" rx="24" fill="#F8F4EE"/>
+  <path d="M64 64H52L40 32H52L58 46L64 32H76L64 64Z" fill="#1A1A1A"/>
+  <text x="96" y="60" fill="#1A1A1A" font-family="Georgia, 'Playfair Display', serif" font-size="36" font-weight="600">BestWriting</text>
+</svg>
